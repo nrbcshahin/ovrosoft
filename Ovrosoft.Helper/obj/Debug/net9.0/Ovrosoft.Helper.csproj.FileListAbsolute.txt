@@ -1,0 +1,12 @@
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\bin\Debug\net9.0\Ovrosoft.Helper.deps.json
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\bin\Debug\net9.0\Ovrosoft.Helper.dll
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\bin\Debug\net9.0\Ovrosoft.Helper.pdb
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.GeneratedMSBuildEditorConfig.editorconfig
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.AssemblyInfoInputs.cache
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.AssemblyInfo.cs
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.csproj.CoreCompileInputs.cache
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.sourcelink.json
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.dll
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\refint\Ovrosoft.Helper.dll
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\Ovrosoft.Helper.pdb
+G:\MOBILE\ovrosoft\Ovrosoft.Helper\obj\Debug\net9.0\ref\Ovrosoft.Helper.dll

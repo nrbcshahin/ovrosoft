@@ -1,0 +1,13 @@
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\bin\Debug\net9.0\Ovrosoft.Entity.deps.json
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\bin\Debug\net9.0\Ovrosoft.Entity.dll
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\bin\Debug\net9.0\Ovrosoft.Entity.pdb
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.csproj.AssemblyReference.cache
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.GeneratedMSBuildEditorConfig.editorconfig
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.AssemblyInfoInputs.cache
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.AssemblyInfo.cs
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.csproj.CoreCompileInputs.cache
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.sourcelink.json
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.dll
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\refint\Ovrosoft.Entity.dll
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\Ovrosoft.Entity.pdb
+G:\MOBILE\ovrosoft\Ovrosoft.Entity\obj\Debug\net9.0\ref\Ovrosoft.Entity.dll

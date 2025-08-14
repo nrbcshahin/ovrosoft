@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "Ovrosoft.Api.Areas.Tools.MenuController",
+    "Method": "MenuList",
+    "RelativePath": "web/menu/menu-list",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "param",
+        "Type": "Ovrosoft.Helper.Models.MenuParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ovrosoft.Api.Areas.Tools.ToolsController",
+    "Method": "ToolsList",
+    "RelativePath": "web/tools/tools-list",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "param",
+        "Type": "Ovrosoft.Helper.Models.MenuParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
