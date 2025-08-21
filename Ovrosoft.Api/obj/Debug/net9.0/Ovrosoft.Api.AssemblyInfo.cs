@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ovrosoft.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4e8a3f325462f812d8b001c3380f8f8cc137687")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7be44476ff7802f989ea93d46823eb59ada71a9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ovrosoft.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ovrosoft.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

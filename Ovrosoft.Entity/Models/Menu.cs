@@ -12,5 +12,9 @@ namespace Ovrosoft.Entity.Models
         public string Url { get; set; }
         public bool IsActive { get; set; }
         public int SerialNo { get; set; }
+
+        public virtual Menu Parent { get; set; } 
+        public virtual ICollection<Menu> Menus { get; set; } = new List<Menu>();
+
     }
 }

@@ -2,7 +2,12 @@ import { postData } from "@/helpers/api";
 import Navbar from "./navbar";
 
 export default async function Header() {
-  const { menus } = await postData("layout/menu-list");
+
+  const param = {
+    parentId : 0,
+  };
+
+  const { menus } = await postData("menu/menu-list", param);
 
   return (
     <>

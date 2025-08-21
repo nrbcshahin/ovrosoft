@@ -33,27 +33,27 @@ export default function Navbar({ menus }) {
           </Link>
 
           {/* Desktop navigation */}
-          <ul className="hidden md:flex items-center gap-4 text-sm font-bold text-gray-600" role="menubar">
+          <ul className="hidden md:flex items-center gap-6 text-sm font-bold text-gray-600" role="menubar">
             {menus.map((menu) => (
               <li key={menu.menuId} className="group relative" role="none">
                 <Link
                   href={baseUrl + menu.url}
                   className="flex items-center gap-1 hover:text-blue-600 transition-colors"
-                  aria-haspopup={menu.categories.length > 0 ? "true" : undefined}
+                  aria-haspopup={menu.menus.length > 0 ? "true" : undefined}
                   aria-expanded="false"
                   role="menuitem"
                   tabIndex={0}
                   aria-label={`Navigate to ${menu.name}`}
                 >
-                  {menu.name} {menu.categories.length > 0 && <ChevronDown size={14} />}
+                  {menu.name} {menu.menus.length > 0 && <ChevronDown size={14} />}
                 </Link>
-                {menu.categories.length > 0 && (
+                {menu.menus.length > 0 && (
                   <ul
                     className="absolute left-0 top-full hidden w-56 rounded-lg bg-white p-4 shadow-lg group-hover:block z-50"
                     role="menu"
-                    aria-label={`${menu.name} categories`}
+                    aria-label={`${menu.name} menus`}
                   >
-                    {menu.categories.map((cat) => (
+                    {menu.menus.map((cat) => (
                       <li key={cat.categoryId} role="none">
                         <Link
                           href={baseUrl + menu.url + "/" + cat.url}
@@ -149,7 +149,7 @@ export default function Navbar({ menus }) {
                 />
               </summary>
               <ul className="ml-4 mt-2 space-y-2" role="list">
-                {menu.categories.map((cat) => (
+                {menu.menus.map((cat) => (
                   <li key={cat.categoryId}>
                     <Link
                       href={baseUrl + menu.url + "/" + cat.url}

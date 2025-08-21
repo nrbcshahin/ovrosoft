@@ -21,31 +21,28 @@ namespace Ovrosoft.Api.Areas.Tools
         [Route("menu-list")]
         public async Task<IActionResult> MenuList([FromBody] MenuParam param)
         {
-            var menus = new List<Menu>();
+            var allMenus = await _entities.Menus
+                .Where(x=>x.IsActive)
+                .OrderBy(m => m.SerialNo)
+                .AsNoTracking()
+                .ToListAsync();
 
-            if (param.ParentId >= 0)
-            {
-                menus = await _entities.Menus
-                   .Where(x => x.ParentId == param.ParentId)
-                   .AsNoTracking()
-                   .ToListAsync();
-            }
+            var nestedMenus = allMenus
+                .Where(m => m.ParentId == 0) 
+                .Select(m => new Menu
+                {
+                    MenuId = m.MenuId,
+                    ParentId = m.ParentId,
+                    Name = m.Name,
+                    Icon = m.Icon,
+                    Url = m.Url,
+                    IsActive = m.IsActive,
+                    SerialNo = m.SerialNo,
+                    Menus = GetChildren(m.MenuId, allMenus)
+                })
+                .ToList();
 
-            if (param.Url != null)
-            {
-                var parentId = await _entities.Menus
-                    .Where(x => x.Url == param.Url)
-                    .AsNoTracking()
-                    .Select(x => x.MenuId)
-                    .FirstOrDefaultAsync();
-
-                menus = await _entities.Menus
-                   .Where(x => x.ParentId == parentId)
-                   .AsNoTracking()
-                   .ToListAsync();
-            }
-
-            if (!menus.Any())
+            if (!nestedMenus.Any())
             {
                 return Ok(new
                 {
@@ -57,8 +54,26 @@ namespace Ovrosoft.Api.Areas.Tools
             return Ok(new
             {
                 Success = true,
-                Menus = menus
+                Menus = nestedMenus
             });
+        }
+
+        List<Menu> GetChildren(int parentId, List<Menu> menus)
+        {
+            return menus
+                .Where(m => m.ParentId == parentId)
+                .Select(m => new Menu
+                {
+                    MenuId = m.MenuId,
+                    ParentId = m.ParentId,
+                    Name = m.Name,
+                    Icon = m.Icon,
+                    Url = m.Url,
+                    IsActive = m.IsActive,
+                    SerialNo = m.SerialNo,
+                    Menus = GetChildren(m.MenuId, menus)
+                })
+                .ToList();
         }
     }
 }
